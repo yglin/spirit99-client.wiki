@@ -15,4 +15,7 @@ Using jshint on the file **bower_components/angular-promise-extras/angular-promi
 The quickest work-around is to put **angular-promise-extras** at the bottom of dependencies list, in bower.json. Thus when grunt creates vendor.js it will put **angular-promise-extras** at the end of vendor.js and the last missing semicolon won't be a problem.
 
 But I decided to do some more, so I jshint **angular-promise-extras** and fixed all the syntax warning.
+
+_OMG there is barely a single semicolon in that file, it's like too many semicolons would kill the author..._
+
 Someday I'll report this issue to its author, someday...
