@@ -16,6 +16,6 @@ The quickest work-around is to put **angular-promise-extras** at the bottom of d
 
 But I decided to do some more, so I jshint **angular-promise-extras** and fixed all the syntax warning.
 
-_OMG there is barely a single semicolon in that file, it's like too many semicolons would kill the author..._
+_OMG there is barely a semicolon in that file, it's like too many semicolons would kill the author..._
 
 Someday I'll report this issue to its author, someday...
