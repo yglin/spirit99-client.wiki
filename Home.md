@@ -1,5 +1,18 @@
 # Develop Diary
 
+## 2015/09/29 - yglin
+
+Tried to [host static website on Google Cloud Storage](https://cloud.google.com/storage/docs/website-configuration) but it seems that user has to register a domain first, then he/she can access hosted website.
+
+[AWS S3](http://docs.aws.amazon.com/AmazonS3/latest/dev/WebsiteHosting.html) will give a endpoint once the website is configured, more convenient to me, a lazy developer.
+
+Then I spent a whole day doing lots of refactoring works, most because I hate the variable **ygUserPref.$storage.selectedServer** spreading all over my controllers and services, especially when there are too much $watches on it.
+
+So I change those part of codes to $watch ygServer.selectedServer, or just don't $watch. This solution makes more sense to me, and it's more hierachical I guess.
+
+***
+
+
 ## 2015/09/28 - yglin
 
 Start to write this diary because of a frustrating problem: 
