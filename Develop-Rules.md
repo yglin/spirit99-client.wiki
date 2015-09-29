@@ -1,1 +1,1 @@
-* Define **getSupportXXX()** functions in ygServer service. Return false if XXX is not supported, otherwise return an angular $resource which offer access to XXX.<br> Ex: getSupportComment() return false if server can not handle comments, or return $resource(commentUrl, ...).
+* Define **getSupportXXX()** functions in ygServer service. Return false if XXX is not supported, otherwise return an angular $resource which offer access to XXX.<br> Ex: getSupportComment() return false if server can not handle comments, otherwise return $resource(commentUrl, ...).
