@@ -8,7 +8,7 @@ Tried to [host static website on Google Cloud Storage](https://cloud.google.com/
 
 Then I spent a whole day doing lots of refactoring works, most because I hate the variable **ygUserPref.$storage.selectedServer** spreading all over my controllers and services, especially when there are too much $watches on it.
 
-So I change those part of codes to $watch ygServer.selectedServer, or just don't $watch. This solution makes more sense to me, and it's more hierachical I guess.
+So I changed those part of codes to $watch **ygServer.selectedServer**, or just don't $watch. This solution makes more sense to me, and I guess it's more hierachical for services co-working with services.
 
 ***
 
