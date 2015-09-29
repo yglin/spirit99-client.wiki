@@ -1,0 +1,1 @@
+* Define _getXXXSupport_ functions in ygServer service. Return false if XXX is not supported, otherwise return an object contain all data related to XXX.<br> Ex: getCommentSupport() return false if server can not handle comments, or return { commentUrl: 'http://ooo.xxx...' } which is needed to build a comment resource.
