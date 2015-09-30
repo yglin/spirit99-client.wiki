@@ -1,5 +1,17 @@
 # Develop Diary
 
+## 2015/09/30 - yglin
+
+Did some little tinkerings, added a button on headbar to trigger the posts-list, removed the search-pane in side menu because we only support searching by title now.
+
+When user opens post view dialog, it now only read 'author' and 'context' from server, and won't read the second time once the post data has 'author' and 'context' in it. Yes this is for reducing unneccessary data-transfering.
+
+Fix the bug that comments disappear and can not add new one.
+
+Read the tutorial of [Deploying an Express Application to Elastic Beanstalk](http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create_deploy_nodejs_express.html) but didn't get it well. Frankly speaking after _step: To update your application with a database_, it's like "OK here is the example code, eat it you lazy ass brainless monkey developer can't even walk without a tutorial".
+
+Found a framework [Express Admin](http://simov.github.io/express-admin/) which can easily launch a website with administrative interface for database. I'll try to get it running on EB tomorrow.
+
 ## 2015/09/29 - yglin
 
 Tried to [host static website on Google Cloud Storage](https://cloud.google.com/storage/docs/website-configuration) but it seems that user has to register a domain first, then he/she can access hosted website.
@@ -29,6 +41,6 @@ The quickest work-around is to put **angular-promise-extras** at the bottom of d
 
 But I decided to do some more, so I jshint **angular-promise-extras** and fixed all the syntax warning.
 
-_OMG there is barely a semicolon in that file, it's like too many semicolons would kill the author..._
+_OMG there is barely a semicolon in that file, it's like too many semicolons would kill the author..._ 
 
 Someday I'll report this issue to its author, someday...
