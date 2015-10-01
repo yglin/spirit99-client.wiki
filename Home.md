@@ -1,5 +1,15 @@
 # Develop Diary
 
+## 2015/10/01 - yglin
+
+I changed my mind about set up the express-admin on my EB. Actually I can always use other interfaces to administrate RDS, at least using mysql CLI, as long as I have access to RDS. So this thing is not so important now.
+
+Fix an ancient bug that removed server can not be added back again. It's because the server is not really removed, it's just hid. Now I realized it was kind a stupid decision. If I don't give user an interface to get back those "hidden" servers, why should I keep them? So now the removed servers are really removed from local storage, flushed all the way into hell.
+
+Moved the "Build icon objects" part in ygPost.assignIconObject() to ygServer.getSupportIconSet(). Before that, ygPost.assignIconObject() will build the icon object on demand, thus makes its code very disgusting. Now ygServer will build icon objects whenever selected server switched, ygPost just assign them to the posts.
+
+Tried to create RDS on EB but ecountered a mystical problem, same as the one in [this thread](https://forums.aws.amazon.com/thread.jspa?messageID=674881&). Damn, stucked again.
+
 ## 2015/09/30 - yglin
 
 Did some little tinkerings, added a button on headbar to trigger the posts-list, removed the search-pane in side menu because we only support searching by title now.
