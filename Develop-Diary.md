@@ -1,0 +1,55 @@
+
+## 2015/10/01 - yglin
+
+I changed my mind about set up the express-admin on my EB. Actually I can always use other interfaces to administrate RDS, at least using mysql CLI, as long as I have access to RDS. So this thing is not so important now.
+
+Fix an ancient bug that removed server can not be added back again. It's because the server is not really removed, it's just hid. Now I realized it was kind a stupid decision. If I don't give user an interface to get back those "hidden" servers, why should I keep them? So now the removed servers are really removed from local storage, flushed all the way into hell.
+
+Moved the "Build icon objects" part in ygPost.assignIconObject() to ygServer.getSupportIconSet(). Before that, ygPost.assignIconObject() will build the icon object on demand, thus makes its code very disgusting. Now ygServer will build icon objects whenever selected server switched, ygPost just assign them to the posts.
+
+Tried to create RDS on EB but ecountered a mystical problem, same as the one in [this thread](https://forums.aws.amazon.com/thread.jspa?messageID=674881&). Damn, stucked again.
+
+## 2015/09/30 - yglin
+
+Did some little tinkerings, added a button on headbar to trigger the posts-list, removed the search-pane in side menu because we only support searching by title now.
+
+When user opens post view dialog, it now only read 'author' and 'context' from server, and won't read the second time once the post data has 'author' and 'context' in it. Yes this is for reducing unneccessary data-transfering.
+
+Fix the bug that comments disappear and can not add new one.
+
+Read the tutorial of [Deploying an Express Application to Elastic Beanstalk](http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create_deploy_nodejs_express.html) but didn't get it well. Frankly speaking after _step: To update your application with a database_, it's like "OK here is the example code, eat it you lazy ass brainless monkey developer can't even walk without a tutorial".
+
+Found a framework [Express Admin](http://simov.github.io/express-admin/) which can easily launch a website with administrative interface for database. I'll try to get it running on EB tomorrow.
+
+## 2015/09/29 - yglin
+
+Tried to [host static website on Google Cloud Storage](https://cloud.google.com/storage/docs/website-configuration) but it seems that user has to register a domain first, then he/she can access hosted website.
+
+[AWS S3](http://docs.aws.amazon.com/AmazonS3/latest/dev/WebsiteHosting.html) will give an url once the website is configured, more convenient to me, a lazy developer.
+
+Then I spent a whole day doing lots of refactoring works, most because I hate the variable **ygUserPref.$storage.selectedServer** spreading all over my controllers and services, especially when there are too much $watches on it.
+
+So I changed those part of codes to $watch **ygServer.selectedServer**, or just don't $watch. This solution makes more sense to me, and I guess it's more hierachical for services co-working with services.
+
+***
+
+
+## 2015/09/28 - yglin
+
+Start to write this diary because of a frustrating problem: 
+* Use `grunt serve` to run develop server, everything works fine.
+* Use `grunt serve:dist` to build distrbutable server and run it, I got this error from vendor.js
+
+`Uncaught TypeError: (intermediate value)(intermediate value)(intermediate value)(...) is not a function`
+
+It turned out to be one of my dependencies: **angular-promise-extras**, forgot to add semicolon at the end of its js file.
+
+Using jshint on the file **bower_components/angular-promise-extras/angular-promise-extras.js** reveals this issue.
+
+The quickest work-around is to put **angular-promise-extras** at the bottom of dependencies list, in bower.json. Thus when grunt creates vendor.js it will put **angular-promise-extras** at the end of vendor.js and the last missing semicolon won't be a problem.
+
+But I decided to do some more, so I jshint **angular-promise-extras** and fixed all the syntax warning.
+
+_OMG there is barely a semicolon in that file, it's like too many semicolons would kill the author..._ 
+
+Someday I'll report this issue to its author, someday...
