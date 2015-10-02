@@ -1,3 +1,9 @@
+## 2015/10/02 - yglin
+
+Use EB CLI to create the nuclear-waste-dev env over again, this time added RDS arguments to "eb create".
+The creating process timed out but somehow the env seemed created successfully, and RDS is instanced, too.
+
+I need a mysql administration interface for RDS, it's better can be embeded into the main node server.
 
 ## 2015/10/01 - yglin
 
