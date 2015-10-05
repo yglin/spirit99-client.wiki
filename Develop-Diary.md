@@ -1,3 +1,13 @@
+## 2015/10/05 - yglin
+
+Forgot to write develop diary yesterday. It was a total chaos yesterday but in summary the data structure of 'nuclear-waste' was finally created on RDS.
+
+Today as usual I did some delightful UI tinkerings, mostly on:
+* Handling case when too many icons in server's iconSet.
+* Adding user-settings panel in side-nav.
+
+I wanted to add a button in user-settings, to clear all user data in local storage, but on second thoughts it's not neccessary since there is not so much data in local storage.
+
 ## 2015/10/02 - yglin
 
 Use EB CLI to create the nuclear-waste-dev env over again, this time added RDS arguments to "eb create".
