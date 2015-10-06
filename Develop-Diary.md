@@ -1,3 +1,14 @@
+## 2015/10/06 - yglin
+
+Add more controls to user settings, include
+* Mute/Unmute all sound fxs
+* Button for setting up current map area as map home.
+* Checkbox for toggling 'Auto open ListPosts when mouse over markers'
+
+Start implementing intro dialog for server's introduciton.
+
+Now I am going to take a shit and going to bed.
+
 ## 2015/10/05 - yglin
 
 Forgot to write develop diary yesterday. It was a total chaos yesterday but in summary the data structure of 'nuclear-waste' was finally created on RDS.
