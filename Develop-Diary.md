@@ -1,3 +1,11 @@
+## 2015/10/07 - yglin
+
+Done with server intro dialog. Add another server "localooxx" to the nuclear-waste node server, I should call it "spirit99-server" now since it holds actually 2 servers(nuclear-waste and localooxx).
+
+My SP(can't help Starting all over to build the code Point) is going to limit-break. Now I have a prototype to show what this site got, it may be the time to sort all these features out and start over the design.
+
+I'm going to design the interesting feature "custom statistics button", hope it will be a really fun ctionality.
+
 ## 2015/10/06 - yglin
 
 Add more controls to user settings, include
