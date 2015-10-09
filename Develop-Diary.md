@@ -1,3 +1,13 @@
+## 2015/10/09 - yglin
+
+Finish the feature of custom statistic buttons, although my code is more like a heap of hippos' shits.
+
+I may added too many constraints on server implements, need some time to think it over again.
+
+Next is to separate adding new post with opening post editor, and to figure out how to use **transformRequest** of $resource's actions.
+
+I want to refactory the code, I really want to...
+
 ## 2015/10/07 - yglin
 
 Done with server intro dialog. Add another server "localooxx" to the nuclear-waste node server, I should call it "spirit99-server" now since it holds actually 2 servers(nuclear-waste and localooxx).
