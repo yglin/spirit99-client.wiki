@@ -1,3 +1,15 @@
+## 2015/10/13 - yglin
+
+Hosted spirit99-server on AWS Elastic-Beanstalk, and hosted spirit99-client on AWS S3.
+
+Fixed a bug that javascript crashes when attempting to delete selected server.
+
+I reckon git very convenient when it put all neccessary files into .git folder. Thus when I want to do some dirty operations on a local working-copy(or copies), I'll just have to deal with the .git folder.
+
+...ok, except for .gitignore
+
+I need an UI for users to quickly pick their posts, or the posts they followed, or the posts they have comments.
+
 ## 2015/10/09 - yglin
 
 Finish the feature of custom statistic buttons, although my code is more like a heap of hippos' shits.
