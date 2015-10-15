@@ -1,5 +1,19 @@
 ## 2015/10/13 - yglin
 
+I managed to make froala directly upload image files to my aws s3 bucket. At first the uploading process either hanged or just failed off after uploading finish. 
+
+Then I found out I was uploading images to froala's own server, which means the _imageUploadToS3_ option never took effect. It's due to the asynchronous again, because I load the data needed for _imageUploadToS3_ in a $http get promise, and the option can not be set after froala initialized.
+
+Then I faced the "invalid policy invalid simple-condition value must be a string" error responsed by AWS S3. 
+
+The error and its solution is mentioned [here](http://www.bennadel.com/blog/2503-amazon-s3-form-post---invalid-policy-invalid-simple-condition-value-must-be-a-string.htm), but luckly I just missed the quote around _success_action_status_'s value.
+
+After that fixed, uploading works like a charm~
+
+Remind myself tomorrow: pull the froala editor out to form a separate set of template html and controller.
+
+## 2015/10/13 - yglin
+
 Hosted spirit99-server on AWS Elastic-Beanstalk, and hosted spirit99-client on AWS S3.
 
 Fixed a bug that javascript crashes when attempting to delete selected server.
