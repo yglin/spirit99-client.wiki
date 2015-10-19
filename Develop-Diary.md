@@ -1,3 +1,18 @@
+## 2015/10/19 - yglin
+
+Use node-mysql's **PoolCluster** feature to solve "Too many connections" problem once for all, I hope so.
+
+And thanks to **PoolCluster**'s capability to connect to different databases, actually it can even connect to different host as different user, I can now dynamically choose station's database during the process of routing requests, and finally I can use a single logic to handle requests against different stations.
+
+I have 2 routing middlewares for 2 stations. 90% of their codes are exactly the same.
+I can no longer stand it that whenever I modify the code I have to modify them both, it's so stupid and  unnecessary.
+
+So I did a lot of work merge these 2 middlewares into single one, just recording the station in req.station, and get connection from a pre-configured pool, which is referred as "group" in PoolCluster.
+
+Then I'm done, today I adapted myself to the DRY(Don't repeat yourself) principle.
+
+I think I can live with my source code more longer.
+
 ## 2015/10/13 - yglin
 
 I managed to make froala directly upload image files to my aws s3 bucket. At first the uploading process either hanged or just failed off after uploading finish. 
