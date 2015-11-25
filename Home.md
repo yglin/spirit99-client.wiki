@@ -1,6 +1,10 @@
-# Features
-* Manage stations
-    * CRUD of stations
+# Resources
+## Station - Physically a restful server providing resources of posts, comments, votes, items, varieties... etc. 
+### Properties
+* ID - Identity name of station
+* portal URL - Url link to portal data
+* portal - Contains all meta data needed for acquiring/representing/manipulating those resources of station.
+    * Import a new station with its portal url
     * Switch between stations
     * Show station introduction
 * CRUD of posts on map
