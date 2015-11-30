@@ -1,4 +1,20 @@
+# Concept KISS![Concept KISS](https://docs.google.com/drawings/d/1CAVJ5O5qUXFEA1DaBUBbIYLOTveKnyzJd3xy37nFdcE/pub?w=1266&h=687)
+
 ## Features
+A web interface that can CRUD+View bunch of **RESOURCES** on the map.
+
+The **RESOURCE** must ... (Requirements for Resource-Provider)
+* be accessed by a RESTful URL, which support CRUD through the corresponding http methods.
+* have 2 properties - latitude and longitude.
+
+The **RESOURCE** can ... (Options for Resource-Provider)
+* have a View URL which direct user to the resource's detail view page.
+* have a SIMPLE VIEW URL which provides a html template illustrating the simple view of RESOURCE. It's used to denote a single resource in list, and in the map marker's info-window.
+
+The **RESOURCE** will ... (Support by this Front-End)
+* generate a detail view if no given VIEW URL.
+* generate a simple view if no given SIMPLE VIEW URL, this view presents only title and thumbnail. 
+
 ### View/Manipulate/Filter Resources
 * Put markers of resource on the map as long as it has latitude and longitude.
 * Resource could be anything: post, comment, user, item ...etc.
