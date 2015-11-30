@@ -1,4 +1,4 @@
-# Concept KISS![Concept KISS](https://docs.google.com/drawings/d/1CAVJ5O5qUXFEA1DaBUBbIYLOTveKnyzJd3xy37nFdcE/pub?w=1266&h=687)
+# Concept of KISS![Concept of KISS](https://docs.google.com/drawings/d/1CAVJ5O5qUXFEA1DaBUBbIYLOTveKnyzJd3xy37nFdcE/pub?w=1266&h=687)
 
 ## Features
 A web interface that can CRUD+View bunch of **RESOURCES** on the map.
